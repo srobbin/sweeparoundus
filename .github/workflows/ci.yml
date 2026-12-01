@@ -15,7 +15,7 @@ jobs:
   rspec:
     runs-on: ubuntu-latest
     container:
-      image: ruby:4.0.9-slim
+      image: ruby:4.0.10-slim
 
     services:
       db:
