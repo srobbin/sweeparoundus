@@ -8,7 +8,7 @@ gem "rails", "~> 8.1"
 gem "bootsnap", "~> 1.26", require: false
 gem "pg", "~> 1.7"
 gem "puma", "~> 8.1"
-gem "redis", "~> 6.0"
+gem "redis", "~> 6.1"
 
 # Frontend / Assets
 gem "dartsass-rails", "~> 0.5.1"
@@ -46,7 +46,7 @@ gem "sentry-sidekiq", "~> 7.2"
 gem "stackprof", "~> 0.2"
 
 # Email / Notifications
-gem "icalendar", "~> 2.13"
+gem "icalendar", "~> 2.14"
 gem "sendgrid-ruby", "~> 6.7"
 
 # GitHub API (CheckSweepingDataUpdatesJob opens data-update PRs).
@@ -85,5 +85,5 @@ group :development do
 end
 
 group :test do
-  gem "webmock", "~> 3.34"
+  gem "webmock", "~> 3.42"
 end
