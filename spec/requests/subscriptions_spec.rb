@@ -752,6 +752,8 @@ RSpec.describe "Subscriptions", type: :request do
   end
 
   describe "GET /subscriptions/manage eager-loads sweeps" do
+    include_context "mid-season clock"
+
     let(:token) { encode_manage_jwt(email) }
 
     # Each alert points at a distinct area (distinct unique number/slug/shortcode)

@@ -1,6 +1,8 @@
 require "rails_helper"
 
 RSpec.describe "Api::V1::Sweeps", type: :request do
+  include_context "mid-season clock"
+
   let!(:area) { create(:area) }
   let(:today) { Time.current.to_date }
 

@@ -145,6 +145,8 @@ RSpec.describe AreaDecorator do
   end
 
   describe "#next_sweep" do
+    include_context "mid-season clock"
+
     context "with an upcoming sweep with multiple dates" do
       before do
         create(:sweep, area: area, date_1: today + 10, date_2: today + 11, date_3: today + 12, date_4: nil)
@@ -186,6 +188,8 @@ RSpec.describe AreaDecorator do
   end
 
   describe "#max_cluster_size" do
+    include_context "mid-season clock"
+
     it "returns 2 when the area has no sweeps" do
       expect(decorated_area.max_cluster_size).to eq(2)
     end

@@ -10,6 +10,7 @@ require 'cgi'
 
 require_relative 'support/factory_bot'
 require_relative 'support/dns_stub'
+require_relative 'support/sweeping_season'
 
 # Requires supporting ruby files with custom matchers and macros, etc, in
 # spec/support/ and its subdirectories. Files matching `spec/**/*_spec.rb` are

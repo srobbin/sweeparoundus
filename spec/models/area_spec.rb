@@ -1,6 +1,32 @@
 require 'rails_helper'
 
 RSpec.describe Area do
+  describe '#sweeps' do
+    include ActiveSupport::Testing::TimeHelpers
+
+    after { travel_back }
+
+    let(:area) { create(:area) }
+
+    it 'includes only sweeps starting in the current year, even in December' do
+      travel_to Time.zone.local(2026, 12, 31, 12)
+      current = create(:sweep, area: area, date_1: Date.new(2026, 12, 31))
+      create(:sweep, area: area, date_1: Date.new(2027, 1, 1))
+      create(:sweep, area: area, date_1: Date.new(2025, 12, 31))
+
+      expect(area.reload.sweeps).to contain_exactly(current)
+    end
+
+    it 'includes January sweeps and excludes sweeps starting in the previous year' do
+      travel_to Time.zone.local(2027, 1, 1, 12)
+      create(:sweep, area: area, date_1: Date.new(2026, 12, 31), date_2: Date.new(2027, 1, 1))
+      current = create(:sweep, area: area, date_1: Date.new(2027, 1, 1))
+
+      expect(area.reload.sweeps).to contain_exactly(current)
+      expect(area.next_sweep).to eq(current)
+    end
+  end
+
   describe '.find_by_coordinates' do
     let!(:area) { create(:area) }
 
@@ -21,6 +47,8 @@ RSpec.describe Area do
   end
 
   describe '#next_sweep' do
+    include_context "mid-season clock"
+
     let(:area) { create(:area) }
     let(:today) { Time.current.to_date }
     let(:future_sweep) { create(:sweep, area: area, date_1: today + 30, date_2: today + 31) }

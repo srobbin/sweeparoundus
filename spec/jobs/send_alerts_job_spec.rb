@@ -1,6 +1,8 @@
 require "rails_helper"
 
 RSpec.describe SendAlertsJob do
+  include_context "mid-season clock"
+
   let!(:area) { create(:area) }
 
   describe "#perform" do

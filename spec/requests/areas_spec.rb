@@ -15,6 +15,8 @@ RSpec.describe "Areas", type: :request do
 
   describe "GET /areas/:id" do
     context "HTML format" do
+      include_context "mid-season clock"
+
       it "renders the area show page" do
         get area_path(area)
 
@@ -47,6 +49,8 @@ RSpec.describe "Areas", type: :request do
     end
 
     context "ICS format" do
+      include_context "mid-season clock"
+
       let!(:sweep) do
         create(:sweep, area: area, date_1: today + 10, date_2: today + 11, date_3: nil, date_4: nil)
       end
