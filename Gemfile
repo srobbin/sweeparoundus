@@ -5,9 +5,9 @@ ruby "4.0.10"
 gem "rails", "~> 8.1"
 
 # Core
-gem "bootsnap", "~> 1.26", require: false
+gem "bootsnap", "~> 1.27", require: false
 gem "pg", "~> 1.7"
-gem "puma", "~> 8.1"
+gem "puma", "~> 8.2"
 gem "redis", "~> 6.1"
 
 # Frontend / Assets
@@ -22,7 +22,7 @@ gem "turbo-rails", "~> 2.0"
 
 # Authentication / Authorization
 gem "devise", "~> 5.0"
-gem "jwt", "~> 3.3"
+gem "jwt", "~> 3.4"
 gem "pundit", "~> 2.5"
 
 # Background Jobs
@@ -38,7 +38,7 @@ gem "rgeo-geojson", "~> 2.2"
 gem "activeadmin", "~> 3.5"
 
 # Monitoring / Performance
-gem "scout_apm", "~> 7.0"
+gem "scout_apm", "~> 7.1"
 gem "scout_apm_logging", "~> 2.2"
 gem "sentry-rails", "~> 7.3"
 gem "sentry-ruby", "~> 7.1"
@@ -72,7 +72,7 @@ group :development, :test do
   gem "factory_bot_rails", "~> 6.5"
   gem "faker", "~> 3.8"
   gem "pg_query", "~> 6.2"
-  gem "prosopite", "~> 2.5"
+  gem "prosopite", "~> 2.6"
   gem "rspec-rails", "~> 8.1"
 end
 
