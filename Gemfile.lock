@@ -164,17 +164,13 @@ GEM
       raabro (~> 1.4)
     globalid (1.4.0)
       activesupport (>= 6.1)
-    google-protobuf (4.36.2)
-      bigdecimal
+    google-protobuf (4.37.0)
       rake (~> 13.3)
-    google-protobuf (4.36.2-aarch64-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.0-aarch64-linux-gnu)
       rake (~> 13.3)
-    google-protobuf (4.36.2-arm64-darwin)
-      bigdecimal
+    google-protobuf (4.37.0-arm64-darwin)
       rake (~> 13.3)
-    google-protobuf (4.36.2-x86_64-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.0-x86_64-linux-gnu)
       rake (~> 13.3)
     googleapis-common-protos-types (1.24.0)
       google-protobuf (~> 4.26)
@@ -338,7 +334,7 @@ GEM
     pg (1.7.1-aarch64-linux)
     pg (1.7.1-arm64-darwin)
     pg (1.7.1-x86_64-linux)
-    pg_query (6.2.5)
+    pg_query (18.1.0)
       google-protobuf (>= 4.34.0)
     pp (0.6.4)
       prettyprint
@@ -615,7 +611,7 @@ DEPENDENCIES
   octokit (~> 10.0)
   ostruct (~> 0.6)
   pg (~> 1.7)
-  pg_query (~> 6.2)
+  pg_query (~> 18.1)
   prosopite (~> 2.6)
   puma (~> 8.2)
   pundit (~> 2.5)
