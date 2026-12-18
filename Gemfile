@@ -71,7 +71,7 @@ group :development, :test do
   gem "debug", "~> 1.11", platforms: [ :mri, :windows ]
   gem "factory_bot_rails", "~> 6.5"
   gem "faker", "~> 3.8"
-  gem "pg_query", "~> 6.2"
+  gem "pg_query", "~> 18.1"
   gem "prosopite", "~> 2.6"
   gem "rspec-rails", "~> 8.1"
 end
