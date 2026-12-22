@@ -68,7 +68,7 @@ gem "ostruct", "~> 0.6"
 gem "tzinfo-data", platforms: [ :windows, :jruby ]
 
 group :development, :test do
-  gem "debug", "~> 1.11", platforms: [ :mri, :windows ]
+  gem "debug", "~> 1.12", platforms: [ :mri, :windows ]
   gem "factory_bot_rails", "~> 6.5"
   gem "faker", "~> 3.8"
   gem "pg_query", "~> 18.1"
