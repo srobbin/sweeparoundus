@@ -22,7 +22,7 @@ gem "turbo-rails", "~> 2.0"
 
 # Authentication / Authorization
 gem "devise", "~> 5.0"
-gem "jwt", "~> 3.4"
+gem "jwt", "~> 3.5"
 gem "pundit", "~> 2.5"
 
 # Background Jobs
@@ -68,7 +68,7 @@ gem "ostruct", "~> 0.6"
 gem "tzinfo-data", platforms: [ :windows, :jruby ]
 
 group :development, :test do
-  gem "debug", "~> 1.12", platforms: [ :mri, :windows ]
+  gem "debug", "~> 1.13", platforms: [ :mri, :windows ]
   gem "factory_bot_rails", "~> 6.5"
   gem "faker", "~> 3.8"
   gem "pg_query", "~> 18.1"
