@@ -85,5 +85,5 @@ group :development do
 end
 
 group :test do
-  gem "webmock", "~> 5.1"
+  gem "webmock", "~> 6.0"
 end
